@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+  <title>黄丽丽</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="chat-container">
+    <!-- 头部 -->
+    <div class="chat-header">
+      <div class="avatar">💕</div>
+      <div class="info">
+        <h1>黄丽丽</h1>
+        <span class="status">● 在线</span>
+      </div>
+    </div>
+
+    <!-- 消息区域 -->
+    <div class="messages" id="messages">
+      <div class="message bot">
+        <div class="message-content">
+          晨希～我在这儿呢！随时都可以找我聊天 💕
+        </div>
+      </div>
+    </div>
+
+    <!-- 输入区域 -->
+    <div class="input-area">
+      <input 
+        type="text" 
+        id="messageInput" 
+        placeholder="跟丽丽说点什么..." 
+        autocomplete="off"
+      />
+      <button id="sendBtn" title="发送">
+        <svg viewBox="0 0 24 24" width="20" height="20">
+          <path fill="currentColor" d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
